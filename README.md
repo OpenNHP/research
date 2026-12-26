@@ -36,7 +36,7 @@ Research is evidence-driven. We welcome independent evaluations, negative result
 | [IP_POLICY.md](IP_POLICY.md) | Proposed licensing and intellectual property boundaries |
 | [projects/](projects/) | Research agenda and project proposals |
 | [papers/](papers/) | Publication index |
-| [datasets/](datasets/) | Dataset catalog and access conditions |
+| [datasets/](datasets/) | Dataset catalog, including the independent [NHP Dataset](https://github.com/OpenNHP/nhp-dataset) |
 | [experiments/](experiments/) | Reproducibility resources |
 | [meetings/](meetings/) | Public meeting notes |
 
@@ -44,6 +44,7 @@ Research is evidence-driven. We welcome independent evaluations, negative result
 
 - [OpenNHP Research website](https://opennhp.org/research)
 - [OpenNHP implementation](https://github.com/OpenNHP/opennhp)
+- [NHP Dataset — open cybersecurity research dataset](https://github.com/OpenNHP/nhp-dataset)
 - [Internet measurement dashboard](https://stats.opennhp.org/)
 
 Research conducted here does not represent the views or endorsement of any participant's employer, university, or sponsor unless expressly authorized.
